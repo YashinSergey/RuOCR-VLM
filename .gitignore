@@ -1,0 +1,11 @@
+.venv/
+.idea/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+
+/vlm_ocr_data/
+/vlm_ocr_quick/
+/vlm_ocr/
+/vlm_ocr_quick_artifacts.zip
+/vlm_ocr_artifacts.zip
